@@ -1,2 +1,4 @@
 # About Me
-My personal repository
+My personal repository.
+## Biography
+I am an Economist.
